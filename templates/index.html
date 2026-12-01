@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="calculator">
+    <h1>Simple Calculator</h1>
+    <p>Student: <strong id="student-initials">LXN</strong></p>
+
+    <input type="number" id="num1" placeholder="Enter first number" step="any">
+    <input type="number" id="num2" placeholder="Enter second number" step="any">
+
+    <div class="buttons">
+      <button type="button" data-operation="add">Add (+)</button>
+      <button type="button" data-operation="subtract">Subtract (-)</button>
+      <button type="button" data-operation="multiply">Multiply (&times;)</button>
+      <button type="button" data-operation="divide">Divide (&divide;)</button>
+    </div>
+
+    <div id="result" role="status"></div>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
